@@ -178,5 +178,5 @@ Run everything with `tests/run_all.sh` (the browser test needs Playwright instal
 
 | Role | |
 |---|---|
-| Project lead | [FrankieMcNutSlap](https://github.com/FrankieMcNutSlap) |
+| Project lead | Austin M. ([FrankieMcNutSlap](https://github.com/FrankieMcNutSlap)) |
 | Lead software developer | Claude (Anthropic), via Claude Code |
